@@ -1,0 +1,16 @@
+[tool.black]
+line-length = 120
+target-version = ["py312"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B008"]  # FastAPI's Depends()-as-default-argument pattern
+
+[tool.mypy]
+python_version = "3.12"
+plugins = []
+ignore_missing_imports = true
